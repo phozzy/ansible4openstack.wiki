@@ -6,7 +6,7 @@ $ ansible-playbook create_server.yml --extra-vars '{"sname": "<server_name>", \
                                                     "keys": "<ssh_key_pair_id>", \
                                                     "sdomain": "<domain>", \
                                                     "spassword": "<otp2join_ipa>", \
-                                                    "snet": "<subnet_id>", \
+                                                    "snet": "<subnet>", \
                                                     "security": ["security_group0_id", "security_group1_id", ...], \
                                                     "simage": "<source_image_id>", \
                                                     "vsize": "<size_in_gb>"}'
@@ -21,7 +21,7 @@ $ ansible-playbook create_server.yml --extra-vars '{"sname": "<server_name>", \
   $ ipa host-add --force --random <server_name>.<domain>
   ```
   or via web_ui
-* subnet_id - id of subnet where you create server
+* subnet - name of subnet where you create server
 * security_groupX_id - id of security groups to use, at minimum they are default and Allow_SSH
 * source_image_id - id of image from which you create volume
 * size_in_gb - desired size of volume you create
